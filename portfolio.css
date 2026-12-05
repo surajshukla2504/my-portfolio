@@ -143,6 +143,9 @@ header {
     font-size: 75px;
     font-weight: 800;
     color: #00d4ff;
+    img{
+        clip-path: circle(50% at 50% 50%);
+    }
 }
 
 .section {
