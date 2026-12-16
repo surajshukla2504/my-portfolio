@@ -146,7 +146,7 @@ header {
     color: #00d4ff;
     overflow: hidden;
     img{
-        clip-path: circle(50% at 50% 50%);
+        clip-path: circle(58% at 50% 50%);
         object-fit: cover;
     object-position: center top;
     }
